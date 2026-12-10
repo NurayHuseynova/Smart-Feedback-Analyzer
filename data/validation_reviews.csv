@@ -1,0 +1,12 @@
+
+text,expected_sentiment
+"Bağlamam gözlədiyimdən tez çatdı, məhsul çox gözəldir.",Positive
+"Satıcı suallarıma nəzakətlə cavab verdi.",Positive
+"Bu mağazadan yenə alış-veriş edəcəyəm, razı qaldım.",Positive
+"Sifarişimin statusu bu gün yeniləndi.",Neutral
+"Qara rəngli modeldən bir ədəd sifariş etdim.",Neutral
+"Çatdırılma sabah saat 12-də olacaq.",Neutral
+"Əla xidmət imiş, zənglərimə heç kim cavab vermədi.",Negative
+"İki həftə gözlədim, bağlama hələ də gəlməyib.",Negative
+"Telefonu ilk dəfə açanda söndü və bir daha işləmədi.",Negative
+"Saytda göstərilən qiymətdən xeyli artıq pul aldılar.",Negative

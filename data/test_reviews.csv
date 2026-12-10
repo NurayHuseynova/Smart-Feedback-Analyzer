@@ -1,0 +1,22 @@
+
+text,expected_sentiment
+"Məhsulun keyfiyyəti çox yaxşıdır və çox razı qaldım.",Positive
+"Sifarişim vaxtında çatdı və hər şey əla idi.",Positive
+"Satıcı çox mehriban və diqqətli idi.",Positive
+"Qiyməti münasibdir və keyfiyyəti də yaxşıdır.",Positive
+"Məhsul gözlədiyimdən daha yaxşı çıxdı.",Positive
+"Xidmətdən çox razıyam və mağazanı tövsiyə edirəm.",Positive
+"Çatdırılma sürətli oldu və bağlama salamat gəldi.",Positive
+"Sifariş bu gün çatdırıldı.",Neutral
+"Məhsulun rəngi şəkildəki ilə eynidir.",Neutral
+"Bu məhsulun qiyməti 25 manatdır.",Neutral
+"Məhsulu dünən sifariş etdim.",Neutral
+"Çatdırılma üçün 3 manat ödəmişəm.",Neutral
+"Qutunun içində iki məhsul var.",Neutral
+"Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",Neutral
+"Məhsul qırıq vəziyyətdə gəldi və istifadə etmək mümkün deyil.",Negative
+"Çatdırılma beş gün gecikdi və heç kim məlumat vermədi.",Negative
+"Satıcının davranışı çox kobud idi.",Negative
+"Aldığım məhsul ümumiyyətlə işləmir.",Negative
+"Qiymət çox yüksəkdir və keyfiyyət buna dəymir.",Negative
+"Əla, sifarişim cəmi üç həftəyə gəldi.",Negative

@@ -1,0 +1,11 @@
+﻿text,expected_sentiment,predicted_sentiment,confidence,correct
+"Bağlamam gözlədiyimdən tez çatdı, məhsul çox gözəldir.",Positive,Positive,0.9998,True
+Satıcı suallarıma nəzakətlə cavab verdi.,Positive,Positive,0.9998,True
+"Bu mağazadan yenə alış-veriş edəcəyəm, razı qaldım.",Positive,Positive,0.9998,True
+Sifarişimin statusu bu gün yeniləndi.,Neutral,Neutral,0.9996,True
+Qara rəngli modeldən bir ədəd sifariş etdim.,Neutral,Neutral,0.9998,True
+Çatdırılma sabah saat 12-də olacaq.,Neutral,Neutral,0.9997,True
+"Əla xidmət imiş, zənglərimə heç kim cavab vermədi.",Negative,Negative,0.9997,True
+"İki həftə gözlədim, bağlama hələ də gəlməyib.",Negative,Negative,0.9997,True
+Telefonu ilk dəfə açanda söndü və bir daha işləmədi.,Negative,Negative,0.9999,True
+Saytda göstərilən qiymətdən xeyli artıq pul aldılar.,Negative,Negative,0.9998,True

@@ -1,0 +1,21 @@
+﻿text,expected_sentiment,predicted_sentiment,confidence,correct
+Məhsulun keyfiyyəti çox yaxşıdır və çox razı qaldım.,Positive,Positive,0.9998,True
+Sifarişim vaxtında çatdı və hər şey əla idi.,Positive,Positive,0.9998,True
+Satıcı çox mehriban və diqqətli idi.,Positive,Positive,0.9998,True
+Qiyməti münasibdir və keyfiyyəti də yaxşıdır.,Positive,Positive,0.9998,True
+Məhsul gözlədiyimdən daha yaxşı çıxdı.,Positive,Positive,0.9998,True
+Xidmətdən çox razıyam və mağazanı tövsiyə edirəm.,Positive,Positive,0.9998,True
+Çatdırılma sürətli oldu və bağlama salamat gəldi.,Positive,Positive,0.9998,True
+Sifariş bu gün çatdırıldı.,Neutral,Neutral,0.9997,True
+Məhsulun rəngi şəkildəki ilə eynidir.,Neutral,Neutral,0.9998,True
+Bu məhsulun qiyməti 25 manatdır.,Neutral,Neutral,0.9998,True
+Məhsulu dünən sifariş etdim.,Neutral,Neutral,0.9949,True
+Çatdırılma üçün 3 manat ödəmişəm.,Neutral,Neutral,0.9996,True
+Qutunun içində iki məhsul var.,Neutral,Neutral,0.9998,True
+"Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",Neutral,Neutral,0.9998,True
+Məhsul qırıq vəziyyətdə gəldi və istifadə etmək mümkün deyil.,Negative,Negative,0.9998,True
+Çatdırılma beş gün gecikdi və heç kim məlumat vermədi.,Negative,Negative,0.9998,True
+Satıcının davranışı çox kobud idi.,Negative,Negative,0.9999,True
+Aldığım məhsul ümumiyyətlə işləmir.,Negative,Negative,0.9999,True
+Qiymət çox yüksəkdir və keyfiyyət buna dəymir.,Negative,Negative,0.9998,True
+"Əla, sifarişim cəmi üç həftəyə gəldi.",Negative,Negative,0.9998,True
